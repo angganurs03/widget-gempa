@@ -1,0 +1,121 @@
+<div id="skd-quiz">
+<style>
+#skd-quiz{font-family:Arial,Helvetica,sans-serif;color:#222;max-width:100%;box-sizing:border-box}
+#skd-quiz *{box-sizing:border-box}
+.sq-head{background:#0b5fa5;color:#fff;padding:12px 14px;border-radius:8px 8px 0 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.sq-head b{font-size:15px}
+.sq-timer{background:#fff;color:#0b5fa5;font-weight:bold;padding:6px 12px;border-radius:6px;font-size:16px}
+.sq-body{border:1px solid #ccc;border-top:none;padding:14px;border-radius:0 0 8px 8px;background:#fff}
+.sq-sec{color:#0b5fa5;font-weight:bold;font-size:13px}
+.sq-q{font-size:16px;font-weight:bold;margin:6px 0 12px}
+.sq-opt{display:block;border:1px solid #bbb;border-radius:6px;padding:10px 12px;margin:8px 0;cursor:pointer;background:#f9f9f9}
+.sq-opt:hover{border-color:#0b5fa5;background:#eaf3fb}
+.sq-opt.sel{border:2px solid #0b5fa5;background:#dbeefd}
+.sq-opt input{margin-right:8px}
+.sq-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sq-btn{padding:10px 16px;border:none;border-radius:6px;cursor:pointer;font-weight:bold;font-size:14px}
+.sq-blue{background:#0b5fa5;color:#fff}
+.sq-grey{background:#e0e0e0;color:#222}
+.sq-green{background:#1e8e3e;color:#fff}
+.sq-red{background:#c5221f;color:#fff}
+.sq-nav{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin-top:14px}
+.sq-nav button{padding:8px 0;border:1px solid #999;border-radius:4px;background:#fff;cursor:pointer;font-weight:bold}
+.sq-nav button.done{background:#1e8e3e;color:#fff;border-color:#1e8e3e}
+.sq-nav button.cur{background:#0b5fa5;color:#fff;border-color:#0b5fa5}
+.sq-nav button.flag{background:#f9ab00;color:#222;border-color:#f9ab00}
+.sq-legend{font-size:12px;color:#555;margin-top:8px}
+.sq-legend span{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:middle}
+.sq-res{border:1px solid #ccc;border-radius:8px;padding:12px;margin:10px 0}
+.sq-pass{color:#1e8e3e;font-weight:bold}
+.sq-fail{color:#c5221f;font-weight:bold}
+.sq-exp{border-top:1px solid #ddd;padding:10px 0}
+.sq-exp .ok{color:#1e8e3e;font-weight:bold}
+.sq-exp .no{color:#c5221f;font-weight:bold}
+@media(max-width:600px){.sq-nav{grid-template-columns:repeat(6,1fr)}}
+</style>
+<div class="sq-head"><b>SELEKSI KOMPETENSI DASAR (SKD) &mdash; CAT BKN</b><span class="sq-timer" id="sq-timer">30:00</span></div>
+<div class="sq-body" id="sq-body">
+<p><b>Simulasi SKD CPNS</b> &mdash; 30 soal latihan (10 TWK, 10 TIU, 10 TKP) dengan format yang sama seperti SKD CPNS 2024.</p>
+<p>Waktu: <b>30 menit</b>. Passing grade (skala ujian sebenarnya): TWK 65, TIU 80, TKP 166.</p>
+<p><button class="sq-btn sq-blue" onclick="sqStart()">Mulai Ujian</button></p>
+</div>
+</div>
+<script>
+var SQ_DATA = [{"sec": "TWK", "secNama": "Tes Wawasan Kebangsaan", "n": 1, "q": "Musyawarah untuk mencapai mufakat merupakan pengamalan Pancasila sila ke-...", "opts": [{"t": "1"}, {"t": "2"}, {"t": "3"}, {"t": "4"}, {"t": "5"}], "ans": 3, "exp": "Sila ke-4 Pancasila berbunyi 'Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan', yang diwujudkan melalui musyawarah mufakat."}, {"sec": "TWK", "secNama": "Tes Wawasan Kebangsaan", "n": 2, "q": "Semboyan Bhinneka Tunggal Ika berasal dari kitab Sutasoma yang ditulis oleh...", "opts": [{"t": "Mpu Prapanca"}, {"t": "Mpu Tantular"}, {"t": "Mpu Kanwa"}, {"t": "Mpu Sedah"}, {"t": "Mpu Panuluh"}], "ans": 1, "exp": "Bhinneka Tunggal Ika berasal dari Kitab Sutasoma karya Mpu Tantular pada masa Kerajaan Majapahit, artinya berbeda-beda tetapi tetap satu jua."}, {"sec": "TWK", "secNama": "Tes Wawasan Kebangsaan", "n": 3, "q": "Menurut Pasal 1 ayat (1) UUD 1945, Negara Indonesia ialah negara kesatuan yang berbentuk...", "opts": [{"t": "Kerajaan"}, {"t": "Federasi"}, {"t": "Republik"}, {"t": "Monarki konstitusional"}, {"t": "Serikat"}], "ans": 2, "exp": "Pasal 1 ayat (1) UUD 1945: 'Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.'"}, {"sec": "TWK", "secNama": "Tes Wawasan Kebangsaan", "n": 4, "q": "Jumlah bulu pada sayap Garuda Pancasila adalah 17 helai, yang melambangkan...", "opts": [{"t": "Bulan kemerdekaan"}, {"t": "Tanggal proklamasi kemerdekaan"}, {"t": "Tahun kemerdekaan"}, {"t": "Jumlah sila Pancasila"}, {"t": "Jumlah provinsi saat merdeka"}], "ans": 1, "exp": "Bulu sayap 17 helai melambangkan tanggal 17, bulu ekor 8 helai melambangkan bulan Agustus, dan bulu leher 45 helai melambangkan tahun 1945."}, {"sec": "TWK", "secNama": "Tes Wawasan Kebangsaan", "n": 5, "q": "Bahasa Indonesia sebagai bahasa persatuan bangsa Indonesia ditegaskan pertama kali dalam...", "opts": [{"t": "Proklamasi Kemerdekaan 1945"}, {"t": "Sumpah Pemuda 28 Oktober 1928"}, {"t": "Sidang BPUPKI"}, {"t": "Piagam Jakarta"}, {"t": "UUD 1945 Pasal 36"}], "ans": 1, "exp": "Sumpah Pemuda 28 Oktober 1928 butir ketiga: 'Kami putra dan putri Indonesia menjunjung bahasa persatuan, bahasa Indonesia.'"}, {"sec": "TWK", "secNama": "Tes Wawasan Kebangsaan", "n": 6, "q": "Sistem pemerintahan yang dianut Negara Kesatuan Republik Indonesia adalah sistem...", "opts": [{"t": "Parlementer"}, {"t": "Presidensial"}, {"t": "Semi presidensial"}, {"t": "Monarki"}, {"t": "Federal"}], "ans": 1, "exp": "Indonesia menganut sistem pemerintahan presidensial, di mana presiden adalah kepala negara sekaligus kepala pemerintahan."}, {"sec": "TWK", "secNama": "Tes Wawasan Kebangsaan", "n": 7, "q": "Lembaga negara yang berwenang menguji undang-undang terhadap Undang-Undang Dasar adalah...", "opts": [{"t": "Mahkamah Agung"}, {"t": "Dewan Perwakilan Rakyat"}, {"t": "Mahkamah Konstitusi"}, {"t": "Komisi Yudisial"}, {"t": "Badan Pemeriksa Keuangan"}], "ans": 2, "exp": "Mahkamah Konstitusi berwenang menguji undang-undang terhadap UUD 1945 (judicial review), sesuai Pasal 24C UUD 1945."}, {"sec": "TWK", "secNama": "Tes Wawasan Kebangsaan", "n": 8, "q": "Salah satu tujuan negara Indonesia sebagaimana tercantum dalam alinea keempat Pembukaan UUD 1945 adalah...", "opts": [{"t": "Menguasai negara lain"}, {"t": "Mencerdaskan kehidupan bangsa"}, {"t": "Menghapus semua perbedaan"}, {"t": "Membatasi kebebasan warga"}, {"t": "Menyeragamkan budaya daerah"}], "ans": 1, "exp": "Tujuan negara dalam Pembukaan UUD 1945 alinea keempat: melindungi segenap bangsa Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia."}, {"sec": "TWK", "secNama": "Tes Wawasan Kebangsaan", "n": 9, "q": "Pancasila disahkan sebagai dasar negara oleh PPKI pada tanggal...", "opts": [{"t": "17 Agustus 1945"}, {"t": "18 Agustus 1945"}, {"t": "1 Juni 1945"}, {"t": "22 Juni 1945"}, {"t": "29 Mei 1945"}], "ans": 1, "exp": "Pancasila disahkan sebagai dasar negara dalam sidang PPKI pada 18 Agustus 1945, bersamaan dengan pengesahan UUD 1945."}, {"sec": "TWK", "secNama": "Tes Wawasan Kebangsaan", "n": 10, "q": "Sikap yang mencerminkan pengamalan sila kedua Pancasila, 'Kemanusiaan yang adil dan beradab', adalah...", "opts": [{"t": "Memaksakan kehendak kepada orang lain"}, {"t": "Menghormati hak asasi manusia dan bersikap tenggang rasa"}, {"t": "Mengutamakan kepentingan pribadi di atas segalanya"}, {"t": "Bersikap acuh terhadap penderitaan orang lain"}, {"t": "Membedakan perlakuan berdasarkan suku dan agama"}], "ans": 1, "exp": "Sila kedua menekankan pengakuan atas martabat manusia, penghormatan terhadap hak asasi manusia, serta sikap tenggang rasa dan tidak semena-mena."}, {"sec": "TIU", "secNama": "Tes Intelegensia Umum", "n": 11, "q": "Sinonim dari kata LESTARI adalah...", "opts": [{"t": "Musnah"}, {"t": "Abadi"}, {"t": "Rusak"}, {"t": "Fana"}, {"t": "Hilang"}], "ans": 1, "exp": "Lestari berarti tetap ada / tidak berubah / kekal, sinonimnya adalah abadi."}, {"sec": "TIU", "secNama": "Tes Intelegensia Umum", "n": 12, "q": "Antonim dari kata DINAMIS adalah...", "opts": [{"t": "Aktif"}, {"t": "Lincah"}, {"t": "Statis"}, {"t": "Cepat"}, {"t": "Energik"}], "ans": 2, "exp": "Dinamis berarti bergerak dan berubah-ubah; antonimnya adalah statis, yang berarti diam dan tidak berubah."}, {"sec": "TIU", "secNama": "Tes Intelegensia Umum", "n": 13, "q": "3, 7, 15, 31, 63, ... Bilangan selanjutnya adalah...", "opts": [{"t": "95"}, {"t": "120"}, {"t": "125"}, {"t": "127"}, {"t": "129"}], "ans": 3, "exp": "Pola: tiap bilangan dikali 2 lalu ditambah 1. 3x2+1=7, 7x2+1=15, 15x2+1=31, 31x2+1=63, 63x2+1=127."}, {"sec": "TIU", "secNama": "Tes Intelegensia Umum", "n": 14, "q": "2, 6, 12, 20, 30, ... Bilangan selanjutnya adalah...", "opts": [{"t": "36"}, {"t": "40"}, {"t": "42"}, {"t": "44"}, {"t": "48"}], "ans": 2, "exp": "Selisih antar bilangan bertambah 2: 4, 6, 8, 10, maka selisih berikutnya 12. 30+12=42."}, {"sec": "TIU", "secNama": "Tes Intelegensia Umum", "n": 15, "q": "Sebuah barang seharga Rp250.000 dijual dengan diskon 20%. Harga setelah diskon adalah...", "opts": [{"t": "Rp180.000"}, {"t": "Rp190.000"}, {"t": "Rp200.000"}, {"t": "Rp210.000"}, {"t": "Rp230.000"}], "ans": 2, "exp": "Diskon 20% dari Rp250.000 = Rp50.000. Harga setelah diskon = Rp250.000 - Rp50.000 = Rp200.000."}, {"sec": "TIU", "secNama": "Tes Intelegensia Umum", "n": 16, "q": "Perbandingan uang Andi dan Budi adalah 3 : 5. Jika jumlah uang mereka Rp64.000, maka uang Andi adalah...", "opts": [{"t": "Rp20.000"}, {"t": "Rp24.000"}, {"t": "Rp30.000"}, {"t": "Rp36.000"}, {"t": "Rp40.000"}], "ans": 1, "exp": "Total bagian = 3+5 = 8. Uang Andi = 3/8 x Rp64.000 = Rp24.000."}, {"sec": "TIU", "secNama": "Tes Intelegensia Umum", "n": 17, "q": "Semua pegawai negeri wajib bersikap netral dalam pemilihan umum. Budi adalah pegawai negeri. Kesimpulan yang tepat adalah...", "opts": [{"t": "Budi boleh memihak salah satu calon"}, {"t": "Budi wajib bersikap netral dalam pemilihan umum"}, {"t": "Budi tidak perlu ikut pemilihan umum"}, {"t": "Budi harus menjadi tim sukses calon"}, {"t": "Tidak dapat disimpulkan"}], "ans": 1, "exp": "Silogisme: premis mayor berlaku untuk semua pegawai negeri, Budi termasuk pegawai negeri, maka kesimpulan berlaku untuk Budi."}, {"sec": "TIU", "secNama": "Tes Intelegensia Umum", "n": 18, "q": "PENULIS : BUKU = PELUKIS : ...", "opts": [{"t": "Kuas"}, {"t": "Lukisan"}, {"t": "Cat"}, {"t": "Kanvas"}, {"t": "Galeri"}], "ans": 1, "exp": "Analogi hasil karya: penulis menghasilkan buku, pelukis menghasilkan lukisan."}, {"sec": "TIU", "secNama": "Tes Intelegensia Umum", "n": 19, "q": "Sebuah kereta melaju dengan kecepatan 90 km/jam selama 2,5 jam. Jarak yang ditempuh kereta tersebut adalah...", "opts": [{"t": "180 km"}, {"t": "200 km"}, {"t": "210 km"}, {"t": "225 km"}, {"t": "240 km"}], "ans": 3, "exp": "Jarak = kecepatan x waktu = 90 x 2,5 = 225 km."}, {"sec": "TIU", "secNama": "Tes Intelegensia Umum", "n": 20, "q": "15% dari 240 adalah...", "opts": [{"t": "30"}, {"t": "32"}, {"t": "34"}, {"t": "36"}, {"t": "40"}], "ans": 3, "exp": "15% x 240 = 15/100 x 240 = 36."}, {"sec": "TKP", "secNama": "Tes Karakteristik Pribadi", "n": 21, "q": "Atasan memberikan tugas mendadak 30 menit sebelum jam pulang, padahal Anda sudah berjanji menjemput anak. Apa yang Anda lakukan?", "opts": [{"t": "Menolak tugas tersebut karena sudah di luar jam kerja", "s": 1}, {"t": "Mengerjakan tugas seadanya lalu pulang tepat waktu", "s": 2}, {"t": "Meminta rekan kerja mengerjakan tugas itu tanpa izin atasan", "s": 3}, {"t": "Menyelesaikan tugas yang mendesak, lalu mengatur ulang jadwal jemput anak dengan keluarga", "s": 5}, {"t": "Mengerjakan tugas sambil mengeluh kepada rekan kerja", "s": 4}], "ans": 3, "exp": "Sikap terbaik adalah mengutamakan tanggung jawab pekerjaan yang mendesak sambil tetap menyelesaikan urusan keluarga dengan komunikasi dan pengaturan ulang."}, {"sec": "TKP", "secNama": "Tes Karakteristik Pribadi", "n": 22, "q": "Anda melihat rekan kerja menjelek-jelekkan instansi tempat Anda bekerja di media sosial. Apa tindakan Anda?", "opts": [{"t": "Membiarkannya karena itu urusan pribadi rekan tersebut", "s": 2}, {"t": "Ikut mengomentari dan menyebarkan unggahan tersebut", "s": 1}, {"t": "Mengingatkan rekan tersebut secara pribadi agar tidak mengulangi dan menjaga nama baik instansi", "s": 5}, {"t": "Langsung melaporkannya ke atasan tanpa berbicara dulu dengan rekan tersebut", "s": 3}, {"t": "Membalas unggahannya dengan membela instansi secara terbuka", "s": 4}], "ans": 2, "exp": "Pendekatan personal yang bijak lebih baik daripada langsung melaporkan atau membalas secara terbuka, karena memberi kesempatan rekan untuk memperbaiki diri."}, {"sec": "TKP", "secNama": "Tes Karakteristik Pribadi", "n": 23, "q": "Seorang warga datang ke loket pelayanan dengan nada marah karena berkasnya ditolak. Apa yang Anda lakukan?", "opts": [{"t": "Membalas dengan nada yang sama agar warga diam", "s": 1}, {"t": "Mendengarkan keluhannya dengan tenang, lalu menjelaskan syarat yang kurang dengan sopan", "s": 5}, {"t": "Meminta warga tersebut datang lain hari", "s": 2}, {"t": "Meminta petugas keamanan mengusir warga tersebut", "s": 1}, {"t": "Menjelaskan syaratnya sambil tetap menunjukkan wajah tidak senang", "s": 3}], "ans": 1, "exp": "Pelayanan publik yang baik adalah tetap tenang, mendengarkan, dan menjelaskan solusi dengan sopan meski warga sedang emosi."}, {"sec": "TKP", "secNama": "Tes Karakteristik Pribadi", "n": 24, "q": "Anda mengetahui rekan kerja menyalahgunakan dana kegiatan kantor untuk kepentingan pribadi. Apa yang Anda lakukan?", "opts": [{"t": "Mendiamkannya karena bukan urusan Anda", "s": 1}, {"t": "Menyebarkan kabar itu kepada rekan kerja lain", "s": 2}, {"t": "Mengingatkan rekan tersebut dan memintanya mengembalikan dana", "s": 4}, {"t": "Melaporkan melalui jalur resmi sesuai prosedur yang berlaku", "s": 5}, {"t": "Meminta bagian dari dana tersebut agar Anda diam", "s": 1}], "ans": 3, "exp": "Penyalahgunaan dana adalah pelanggaran integritas. Tindakan yang benar adalah melapor melalui jalur resmi agar ditindaklanjuti sesuai prosedur."}, {"sec": "TKP", "secNama": "Tes Karakteristik Pribadi", "n": 25, "q": "Tim Anda harus menyelesaikan laporan penting dalam waktu 2 hari, padahal beban kerja sedang sangat tinggi. Apa yang Anda lakukan?", "opts": [{"t": "Mengerjakan sendiri tanpa melibatkan tim agar cepat selesai", "s": 2}, {"t": "Membagi tugas sesuai kemampuan anggota tim dan menyusun prioritas bersama", "s": 5}, {"t": "Meminta perpanjangan waktu tanpa mencoba mengerjakannya dulu", "s": 3}, {"t": "Mengerjakan bagian yang mudah saja dan membiarkan sisanya", "s": 1}, {"t": "Menunggu instruksi atasan tanpa inisiatif apa pun", "s": 2}], "ans": 1, "exp": "Kerja tim yang efektif adalah membagi tugas sesuai kemampuan dan menyusun prioritas, sehingga target tercapai bersama."}, {"sec": "TKP", "secNama": "Tes Karakteristik Pribadi", "n": 26, "q": "Ide Anda ditolak dalam rapat karena dianggap kurang sesuai. Bagaimana sikap Anda?", "opts": [{"t": "Menerima dengan lapang dada, mengevaluasi kekurangan ide, lalu memperbaikinya", "s": 5}, {"t": "Bersikeras mempertahankan ide tersebut meski sudah ditolak", "s": 2}, {"t": "Tidak mau lagi menyampaikan ide dalam rapat berikutnya", "s": 1}, {"t": "Menyalahkan peserta rapat yang menolak ide Anda", "s": 1}, {"t": "Menerima penolakan tetapi menyimpan dendam kepada yang menolak", "s": 3}], "ans": 0, "exp": "Sikap profesional adalah menerima kritik, mengevaluasi diri, dan memperbaiki ide agar lebih baik di kesempatan berikutnya."}, {"sec": "TKP", "secNama": "Tes Karakteristik Pribadi", "n": 27, "q": "Antrean pelayanan di tempat Anda bekerja sangat panjang dan warga mulai gelisah. Apa yang Anda lakukan?", "opts": [{"t": "Tetap melayani seperti biasa tanpa menghiraukan kegelisahan warga", "s": 2}, {"t": "Menjelaskan penyebab antrean, meminta maaf, dan melayani dengan tetap ramah dan cepat", "s": 5}, {"t": "Mendahulukan warga yang Anda kenal agar antrean berkurang", "s": 1}, {"t": "Menutup loket sementara agar warga bubar", "s": 1}, {"t": "Menyuruh warga menunggu di luar ruangan", "s": 3}], "ans": 1, "exp": "Komunikasi yang baik dan pelayanan yang tetap ramah akan meredakan kegelisahan warga meski antrean panjang."}, {"sec": "TKP", "secNama": "Tes Karakteristik Pribadi", "n": 28, "q": "Anda berbeda pendapat dengan rekan kerja mengenai cara menyelesaikan sebuah tugas. Bagaimana Anda menyikapinya?", "opts": [{"t": "Memaksakan cara Anda karena merasa paling benar", "s": 1}, {"t": "Menghindari rekan tersebut dan mengerjakan tugas sendiri", "s": 2}, {"t": "Berdiskusi dengan rekan untuk mencari jalan tengah yang terbaik", "s": 5}, {"t": "Membiarkan tugas terbengkalai karena tidak sepakat", "s": 1}, {"t": "Meminta atasan memutuskan tanpa berdiskusi dulu", "s": 3}], "ans": 2, "exp": "Perbedaan pendapat diselesaikan dengan diskusi dan mencari solusi terbaik bersama, bukan dengan memaksakan kehendak atau menghindar."}, {"sec": "TKP", "secNama": "Tes Karakteristik Pribadi", "n": 29, "q": "Anda diberi tugas yang belum pernah Anda kerjakan sebelumnya dan tidak ada yang membimbing. Apa yang Anda lakukan?", "opts": [{"t": "Menolak tugas tersebut karena bukan bidang Anda", "s": 1}, {"t": "Mencoba mempelajarinya secara mandiri dan bertanya kepada yang berpengalaman", "s": 5}, {"t": "Mengerjakannya asal-asalan agar cepat selesai", "s": 1}, {"t": "Menunda-nunda sampai ada yang membantu", "s": 2}, {"t": "Mengerjakan seadanya tanpa berusaha memahami tugasnya", "s": 3}], "ans": 1, "exp": "Sikap belajar mandiri dan proaktif bertanya menunjukkan kemauan berkembang dan tanggung jawab terhadap tugas."}, {"sec": "TKP", "secNama": "Tes Karakteristik Pribadi", "n": 30, "q": "Atasan memberikan arahan yang menurut Anda kurang tepat dan berisiko merugikan pelayanan. Apa yang Anda lakukan?", "opts": [{"t": "Mengikuti arahan begitu saja tanpa peduli akibatnya", "s": 2}, {"t": "Menolak arahan tersebut di depan banyak orang", "s": 1}, {"t": "Menyampaikan keberatan secara sopan disertai data dan alternatif solusi", "s": 5}, {"t": "Mengabaikan arahan dan mengerjakan dengan cara sendiri diam-diam", "s": 3}, {"t": "Mengeluh kepada rekan kerja tentang arahan atasan", "s": 1}], "ans": 2, "exp": "Keberatan terhadap arahan atasan disampaikan secara sopan, berbasis data, dan disertai alternatif solusi — bukan dengan penolakan terbuka atau diam-diam."}];
+var sqAns = {}, sqFlag = {}, sqCur = 0, sqLeft = 1800, sqTimer = null, sqDone = false;
+function sqFmt(s){var m=Math.floor(s/60),ss=s%60;return (m<10?"0":"")+m+":"+(ss<10?"0":"")+ss;}
+function sqStart(){
+  sqTimer=setInterval(function(){sqLeft--;var t=document.getElementById("sq-timer");if(t)t.textContent=sqFmt(Math.max(sqLeft,0));if(sqLeft<=0){clearInterval(sqTimer);sqFinish(true);}},1000);
+  sqRender();
+}
+function sqRender(){
+  var q=SQ_DATA[sqCur], b=document.getElementById("sq-body"), h="";
+  h+='<div class="sq-sec">'+q.sec+' &mdash; '+q.secNama+' &nbsp;|&nbsp; Soal '+q.n+' dari 30</div>';
+  h+='<div class="sq-q">'+q.n+'. '+q.q+'</div>';
+  var letters=["A","B","C","D","E"];
+  for(var i=0;i<q.opts.length;i++){
+    var sel=(sqAns[sqCur]===i)?" sel":"", chk=(sqAns[sqCur]===i)?" checked":"";
+    h+='<label class="sq-opt'+sel+'"><input type="radio" name="sqo" value="'+i+'"'+chk+' onclick="sqPick('+i+')"> <b>'+letters[i]+'.</b> '+q.opts[i].t+'</label>';
+  }
+  h+='<div class="sq-btns">';
+  h+='<button class="sq-btn sq-grey" onclick="sqMove(-1)"'+(sqCur===0?" disabled":"")+'>&laquo; Sebelumnya</button>';
+  h+='<button class="sq-btn sq-grey" onclick="sqToggleFlag()">Ragu-ragu</button>';
+  if(sqCur<SQ_DATA.length-1){h+='<button class="sq-btn sq-blue" onclick="sqMove(1)">Simpan &amp; Lanjutkan &raquo;</button>';}
+  h+='<button class="sq-btn sq-green" onclick="sqAskFinish()">Selesai Ujian</button>';
+  h+='</div>';
+  h+='<div class="sq-nav">';
+  for(var j=0;j<SQ_DATA.length;j++){
+    var cls=""; if(sqAns[j]!==undefined)cls="done"; if(sqFlag[j])cls="flag"; if(j===sqCur)cls="cur";
+    h+='<button class="'+cls+'" onclick="sqGo('+j+')">'+(j+1)+'</button>';
+  }
+  h+='</div>';
+  h+='<div class="sq-legend"><span style="background:#1e8e3e"></span> Dijawab &nbsp; <span style="background:#0b5fa5"></span> Sedang dibuka &nbsp; <span style="background:#f9ab00"></span> Ragu-ragu &nbsp; <span style="background:#fff;border:1px solid #999"></span> Belum dijawab</div>';
+  b.innerHTML=h;
+}
+function sqPick(i){sqAns[sqCur]=i;sqRender();}
+function sqMove(d){sqCur=Math.min(SQ_DATA.length-1,Math.max(0,sqCur+d));sqRender();}
+function sqGo(i){sqCur=i;sqRender();}
+function sqToggleFlag(){sqFlag[sqCur]=!sqFlag[sqCur];sqRender();}
+function sqAskFinish(){
+  var a=Object.keys(sqAns).length, f=Object.keys(sqFlag).filter(function(k){return sqFlag[k];}).length;
+  if(confirm("Selesaikan ujian?\nDijawab: "+a+" dari 30 soal.\nRagu-ragu: "+f+" soal.\n\nKlik OK untuk melihat skor.")){sqFinish(false);}
+}
+function sqScore(){
+  var raw={TWK:0,TIU:0,TKP:0}, cnt={TWK:0,TIU:0,TKP:0};
+  for(var i=0;i<SQ_DATA.length;i++){
+    var q=SQ_DATA[i]; cnt[q.sec]++;
+    if(sqAns[i]===undefined)continue;
+    if(q.sec==="TKP"){raw.TKP+=q.opts[sqAns[i]].s;}
+    else if(sqAns[i]===q.ans){raw[q.sec]+=5;}
+  }
+  return {raw:raw, cnt:cnt,
+    twk:Math.round(raw.TWK/50*150), tiu:Math.round(raw.TIU/50*175), tkp:Math.round(raw.TKP/50*225)};
+}
+function sqFinish(auto){
+  if(sqDone)return; sqDone=true; if(sqTimer)clearInterval(sqTimer);
+  var s=sqScore(), b=document.getElementById("sq-body");
+  var tot=s.twk+s.tiu+s.tkp;
+  var pTWK=s.twk>=65, pTIU=s.tiu>=80, pTKP=s.tkp>=166;
+  var lulus=pTWK&&pTIU&&pTKP;
+  var h='<h3>HASIL SIMULASI SKD</h3>';
+  if(auto)h+="<p><i>Waktu habis — jawaban tersimpan otomatis.</i></p>";
+  h+='<div class="sq-res"><b>Total skor (skala penuh): '+tot+' / 550</b><br>';
+  h+='<span class="'+(lulus?"sq-pass":"sq-fail")+'">'+(lulus?"SELAMAT, ANDA LULUS SIMULASI INI":"BELUM LULUS — TETAP SEMANGAT, COBA LAGI")+'</span></div>';
+  h+='<div class="sq-res"><b>TWK:</b> '+s.twk+' / 150 (passing grade 65) — <span class="'+(pTWK?"sq-pass":"sq-fail")+'">'+(pTWK?"LULUS":"BELUM LULUS")+'</span><br>';
+  h+='<b>TIU:</b> '+s.tiu+' / 175 (passing grade 80) — <span class="'+(pTIU?"sq-pass":"sq-fail")+'">'+(pTIU?"LULUS":"BELUM LULUS")+'</span><br>';
+  h+='<b>TKP:</b> '+s.tkp+' / 225 (passing grade 166) — <span class="'+(pTKP?"sq-pass":"sq-fail")+'">'+(pTKP?"LULUS":"BELUM LULUS")+'</span></div>';
+  h+='<p style="font-size:12px;color:#555">Skor diskalakan ke skala ujian sebenarnya (TWK maks 150, TIU 175, TKP 225) karena simulasi ini berisi 10 soal per bagian, sedangkan ujian sebenarnya 30/35/45 soal.</p>';
+  h+='<h3>Pembahasan</h3>';
+  var letters=["A","B","C","D","E"];
+  for(var i=0;i<SQ_DATA.length;i++){
+    var q=SQ_DATA[i], mine=sqAns[i], ok=(mine===q.ans);
+    h+='<div class="sq-exp"><b>'+q.n+'. '+q.sec+'</b> — ';
+    if(q.sec==="TKP"){h+=(mine===undefined?"Tidak dijawab":("Jawaban Anda: "+letters[mine]+" (skor "+q.opts[mine].s+")"));}
+    else{h+=(mine===undefined?"Tidak dijawab":("Jawaban Anda: "+letters[mine]+" — "))+(mine===undefined?"":(ok?'<span class="ok">Benar</span>':'<span class="no">Salah</span>'));}
+    h+='<br>Jawaban benar: <b>'+letters[q.ans]+'.</b> '+q.opts[q.ans].t+'<br><i>'+q.exp+'</i></div>';
+  }
+  h+='<p><button class="sq-btn sq-blue" onclick="location.reload()">Ulangi Simulasi</button></p>';
+  b.innerHTML=h;
+  window.scrollTo(0,document.getElementById("skd-quiz").offsetTop);
+}
+</script>
