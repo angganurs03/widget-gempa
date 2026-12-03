@@ -1,0 +1,133 @@
+<div id="skd-quiz">
+<style>
+#skd-quiz{font-family:Arial,Helvetica,sans-serif;color:#222;max-width:100%;box-sizing:border-box}
+#skd-quiz *{box-sizing:border-box}
+.sq-head{background:#0b5fa5;color:#fff;padding:12px 14px;border-radius:8px 8px 0 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.sq-head b{font-size:15px}
+.sq-timer{background:#fff;color:#0b5fa5;font-weight:bold;padding:6px 12px;border-radius:6px;font-size:16px}
+.sq-body{border:1px solid #ccc;border-top:none;padding:14px;border-radius:0 0 8px 8px;background:#fff}
+.sq-sec{color:#0b5fa5;font-weight:bold;font-size:13px}
+.sq-q{font-size:16px;font-weight:bold;margin:6px 0 12px}
+.sq-opt{display:block;border:1px solid #bbb;border-radius:6px;padding:10px 12px;margin:8px 0;cursor:pointer;background:#f9f9f9}
+.sq-opt:hover{border-color:#0b5fa5;background:#eaf3fb}
+.sq-opt.sel{border:2px solid #0b5fa5;background:#dbeefd}
+.sq-opt input{margin-right:8px}
+.sq-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.sq-btn{padding:10px 16px;border:none;border-radius:6px;cursor:pointer;font-weight:bold;font-size:14px}
+.sq-blue{background:#0b5fa5;color:#fff}
+.sq-grey{background:#e0e0e0;color:#222}
+.sq-green{background:#1e8e3e;color:#fff}
+.sq-red{background:#c5221f;color:#fff}
+.sq-nav{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin-top:14px}
+.sq-nav button{padding:8px 0;border:1px solid #999;border-radius:4px;background:#fff;cursor:pointer;font-weight:bold}
+.sq-nav button.done{background:#1e8e3e;color:#fff;border-color:#1e8e3e}
+.sq-nav button.cur{background:#0b5fa5;color:#fff;border-color:#0b5fa5}
+.sq-nav button.flag{background:#f9ab00;color:#222;border-color:#f9ab00}
+.sq-legend{font-size:12px;color:#555;margin-top:8px}
+.sq-legend span{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:middle}
+.sq-res{border:1px solid #ccc;border-radius:8px;padding:12px;margin:10px 0}
+.sq-pass{color:#1e8e3e;font-weight:bold}
+.sq-fail{color:#c5221f;font-weight:bold}
+.sq-exp{border-top:1px solid #ddd;padding:10px 0}
+.sq-exp .ok{color:#1e8e3e;font-weight:bold}
+.sq-exp .no{color:#c5221f;font-weight:bold}
+@media(max-width:600px){.sq-nav{grid-template-columns:repeat(6,1fr)}}
+</style>
+<div class="sq-head"><b>LATIHAN SKD + KETERAMPILAN SATWA &mdash; CAT</b><span class="sq-timer" id="sq-timer">190:00</span></div>
+<div class="sq-body" id="sq-body">
+<p><b>Latihan SKD + Keterampilan Satwa Liar</b> &mdash; 210 soal latihan (TWK 30, TIU 35, TKP 45, Keterampilan Satwa 100).</p>
+<p>Waktu: <b>190 menit</b> (SKD 100 menit + SKB 90 menit). Passing grade SKD: TWK 65, TIU 80, TKP 166. Soal latihan orisinal, bukan bocoran soal asli.</p>
+<p><button class="sq-btn sq-blue" onclick="sqStart()" disabled>Memuat soal...</button></p>
+</div>
+</div>
+<script>
+var SQ_DATA=[];
+var sqAns = {}, sqFlag = {}, sqCur = 0, sqLeft = 11400, sqTimer = null, sqDone = false;
+function sqFmt(s){var m=Math.floor(s/60),ss=s%60;return (m<10?"0":"")+m+":"+(ss<10?"0":"")+ss;}
+function sqStart(){
+  sqTimer=setInterval(function(){sqLeft--;var t=document.getElementById("sq-timer");if(t)t.textContent=sqFmt(Math.max(sqLeft,0));if(sqLeft<=0){clearInterval(sqTimer);sqFinish(true);}},1000);
+  sqRender();
+}
+function sqRender(){
+  var q=SQ_DATA[sqCur], b=document.getElementById("sq-body"), h="";
+  h+='<div class="sq-sec">'+q.sec+' &mdash; '+q.secNama+' &nbsp;|&nbsp; Soal '+q.n+' dari 210</div>';
+  h+='<div class="sq-q">'+q.n+'. '+q.q+'</div>';
+  var letters=["A","B","C","D","E"];
+  for(var i=0;i<q.opts.length;i++){
+    var sel=(sqAns[sqCur]===i)?" sel":"", chk=(sqAns[sqCur]===i)?" checked":"";
+    h+='<label class="sq-opt'+sel+'"><input type="radio" name="sqo" value="'+i+'"'+chk+' onclick="sqPick('+i+')"> <b>'+letters[i]+'.</b> '+q.opts[i].t+'</label>';
+  }
+  h+='<div class="sq-btns">';
+  h+='<button class="sq-btn sq-grey" onclick="sqMove(-1)"'+(sqCur===0?" disabled":"")+'>&laquo; Sebelumnya</button>';
+  h+='<button class="sq-btn sq-grey" onclick="sqToggleFlag()">Ragu-ragu</button>';
+  if(sqCur<SQ_DATA.length-1){h+='<button class="sq-btn sq-blue" onclick="sqMove(1)">Simpan &amp; Lanjutkan &raquo;</button>';}
+  h+='<button class="sq-btn sq-green" onclick="sqAskFinish()">Selesai Ujian</button>';
+  h+='</div>';
+  h+='<div class="sq-nav">';
+  for(var j=0;j<SQ_DATA.length;j++){
+    var cls=""; if(sqAns[j]!==undefined)cls="done"; if(sqFlag[j])cls="flag"; if(j===sqCur)cls="cur";
+    h+='<button class="'+cls+'" onclick="sqGo('+j+')">'+(j+1)+'</button>';
+  }
+  h+='</div>';
+  h+='<div class="sq-legend"><span style="background:#1e8e3e"></span> Dijawab &nbsp; <span style="background:#0b5fa5"></span> Sedang dibuka &nbsp; <span style="background:#f9ab00"></span> Ragu-ragu &nbsp; <span style="background:#fff;border:1px solid #999"></span> Belum dijawab</div>';
+  b.innerHTML=h;
+}
+function sqPick(i){sqAns[sqCur]=i;sqRender();}
+function sqMove(d){sqCur=Math.min(SQ_DATA.length-1,Math.max(0,sqCur+d));sqRender();}
+function sqGo(i){sqCur=i;sqRender();}
+function sqToggleFlag(){sqFlag[sqCur]=!sqFlag[sqCur];sqRender();}
+function sqAskFinish(){
+  var a=Object.keys(sqAns).length, f=Object.keys(sqFlag).filter(function(k){return sqFlag[k];}).length;
+  if(confirm("Selesaikan ujian?\nDijawab: "+a+" dari 210 soal.\nRagu-ragu: "+f+" soal.\n\nKlik OK untuk melihat skor.")){sqFinish(false);}
+}
+function sqScore(){
+  var raw={TWK:0,TIU:0,TKP:0,SATWA:0}, cnt={TWK:0,TIU:0,TKP:0,SATWA:0};
+  for(var i=0;i<SQ_DATA.length;i++){
+    var q=SQ_DATA[i]; cnt[q.sec]++;
+    if(sqAns[i]===undefined)continue;
+    if(q.sec==="TKP"){raw.TKP+=q.opts[sqAns[i]].s;}
+    else if(sqAns[i]===q.ans){raw[q.sec]+=5;}
+  }
+  return {raw:raw, cnt:cnt,
+    twk:raw.TWK, tiu:raw.TIU, tkp:raw.TKP, satwa:raw.SATWA};
+}
+function sqFinish(auto){
+  if(sqDone)return; sqDone=true; if(sqTimer)clearInterval(sqTimer);
+  var s=sqScore(), b=document.getElementById("sq-body");
+  var tot=s.twk+s.tiu+s.tkp;
+  var pTWK=s.twk>=65, pTIU=s.tiu>=80, pTKP=s.tkp>=166;
+  var lulus=pTWK&&pTIU&&pTKP;
+  var h='<h3>HASIL SIMULASI SKD</h3>';
+  if(auto)h+="<p><i>Waktu habis — jawaban tersimpan otomatis.</i></p>";
+  h+='<div class="sq-res"><b>Total skor SKD: '+tot+' / 550</b><br><b>Skor Keterampilan Satwa: '+s.satwa+' / 500</b><br>';
+  h+='<span class="'+(lulus?"sq-pass":"sq-fail")+'">'+(lulus?"SELAMAT, ANDA LULUS SIMULASI INI":"BELUM LULUS — TETAP SEMANGAT, COBA LAGI")+'</span></div>';
+  h+='<div class="sq-res"><b>TWK:</b> '+s.twk+' / 150 (passing grade 65) — <span class="'+(pTWK?"sq-pass":"sq-fail")+'">'+(pTWK?"LULUS":"BELUM LULUS")+'</span><br>';
+  h+='<b>TIU:</b> '+s.tiu+' / 175 (passing grade 80) — <span class="'+(pTIU?"sq-pass":"sq-fail")+'">'+(pTIU?"LULUS":"BELUM LULUS")+'</span><br>';
+  h+='<b>TKP:</b> '+s.tkp+' / 225 (passing grade 166) — <span class="'+(pTKP?"sq-pass":"sq-fail")+'">'+(pTKP?"LULUS":"BELUM LULUS")+'</span><br>';
+  h+='<b>Keterampilan Satwa:</b> '+s.satwa+' / 500</div>';
+  h+='<p style="font-size:12px;color:#555">Penilaian: TWK/TIU/Keterampilan Satwa benar = 5, salah/kosong = 0. TKP dinilai 1-5 sesuai pilihan.</p>';
+  h+='<h3>Pembahasan</h3>';
+  var letters=["A","B","C","D","E"];
+  for(var i=0;i<SQ_DATA.length;i++){
+    var q=SQ_DATA[i], mine=sqAns[i], ok=(mine===q.ans);
+    h+='<div class="sq-exp"><b>'+q.n+'. '+q.sec+'</b> — ';
+    if(q.sec==="TKP"){h+=(mine===undefined?"Tidak dijawab":("Jawaban Anda: "+letters[mine]+" (skor "+q.opts[mine].s+")"));}
+    else{h+=(mine===undefined?"Tidak dijawab":("Jawaban Anda: "+letters[mine]+" — "))+(mine===undefined?"":(ok?'<span class="ok">Benar</span>':'<span class="no">Salah</span>'));}
+    h+='<br>Jawaban benar: <b>'+letters[q.ans]+'.</b> '+q.opts[q.ans].t+'<br><i>'+q.exp+'</i></div>';
+  }
+  h+='<p><button class="sq-btn sq-blue" onclick="location.reload()">Ulangi Simulasi</button></p>';
+  b.innerHTML=h;
+  window.scrollTo(0,document.getElementById("skd-quiz").offsetTop);
+}
+</script>
+<script>
+fetch("https://cdn.jsdelivr.net/gh/angganurs03/widget-gempa@main/latihan-skd-keterampilan-satwa.json").then(function(r){return r.json();}).then(function(d){
+  d.bagian.forEach(function(bag){bag.soal.forEach(function(s){
+    var opts,correct;
+    if(bag.kode==="TKP"){opts=s.pilihan.map(function(p){return{t:p.teks,s:p.skor};});correct=s.pilihan.findIndex(function(p){return p.skor===5;});}
+    else{var k=["A","B","C","D","E"];opts=k.map(function(x){return{t:s.pilihan[x]};});correct=k.indexOf(s.jawaban_benar);}
+    SQ_DATA.push({sec:bag.kode,secNama:bag.nama,n:s.nomor,q:s.pertanyaan,opts:opts,ans:correct,exp:s.pembahasan});
+  });});
+  var btn=document.querySelector("#sq-body button"); if(btn){btn.disabled=false;btn.textContent="Mulai Ujian";}
+}).catch(function(){var b=document.getElementById("sq-body");if(b)b.innerHTML="<p>Gagal memuat soal. Periksa koneksi lalu muat ulang halaman.</p>";});
+</script>
