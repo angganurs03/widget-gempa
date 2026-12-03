@@ -97,9 +97,11 @@ function sqFinish(auto){
   var tot=s.twk+s.tiu+s.tkp;
   var pTWK=s.twk>=65, pTIU=s.tiu>=80, pTKP=s.tkp>=166;
   var lulus=pTWK&&pTIU&&pTKP;
-  var h='<h3>HASIL SIMULASI SKD</h3>';
+  var benar=0; for(var k=0;k<SQ_DATA.length;k++){if(sqAns[k]===SQ_DATA[k].ans)benar++;}
+  var persen=Math.round(benar/SQ_DATA.length*100);
+  var h='<h3>HASIL LATIHAN</h3>';
   if(auto)h+="<p><i>Waktu habis — jawaban tersimpan otomatis.</i></p>";
-  h+='<div class="sq-res"><b>Total skor SKD: '+tot+' / 550</b><br><b>Skor Keterampilan Satwa: '+s.satwa+' / 500</b><br>';
+  h+='<div class="sq-res"><b>Benar: '+benar+' dari '+SQ_DATA.length+' soal ('+persen+'%)</b><br><b>Total skor SKD: '+tot+' / 550</b><br><b>Skor Keterampilan Satwa: '+s.satwa+' / 500</b><br>';
   h+='<span class="'+(lulus?"sq-pass":"sq-fail")+'">'+(lulus?"SELAMAT, ANDA LULUS SIMULASI INI":"BELUM LULUS — TETAP SEMANGAT, COBA LAGI")+'</span></div>';
   h+='<div class="sq-res"><b>TWK:</b> '+s.twk+' / 150 (passing grade 65) — <span class="'+(pTWK?"sq-pass":"sq-fail")+'">'+(pTWK?"LULUS":"BELUM LULUS")+'</span><br>';
   h+='<b>TIU:</b> '+s.tiu+' / 175 (passing grade 80) — <span class="'+(pTIU?"sq-pass":"sq-fail")+'">'+(pTIU?"LULUS":"BELUM LULUS")+'</span><br>';
