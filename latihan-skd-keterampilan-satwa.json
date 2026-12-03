@@ -1,0 +1,1030 @@
+{
+  "judul": "Latihan SKD dan Keterampilan Satwa",
+  "deskripsi": "Datasheet latihan soal SKD (TWK, TIU, TKP) dan Keterampilan Satwa untuk jabatan Pelatih dan Perawat Satwa Liar, lengkap dengan jawaban dan pembahasan.",
+  "catatan": "Soal latihan orisinal yang disusun mengikuti kisi-kisi materi. Bukan bocoran soal asli ujian CPNS.",
+  "jabatan": "Pelatih dan Perawat Satwa Liar",
+  "tanggal_dibuat": "2026-12-03",
+  "total_soal": 60,
+  "passing_grade": {
+    "keterangan": "Nilai ambang batas SKD CPNS 2024 formasi umum (TWK dan TIU: tiap jawaban benar bernilai 5; TKP: tiap soal bernilai 1-5)",
+    "tiu": 80,
+    "tkp": 166,
+    "twk": 65
+  },
+  "cara_penilaian": {
+    "catatan_simulasi": "Simulasi ini berisi 10 soal per bagian (total 30 soal). Untuk latihan, hitung skor Anda lalu bandingkan dengan passing grade di atas.",
+    "tkp": "Tiap soal bernilai 1 sampai 5 sesuai pilihan jawaban. Nilai maksimal TKP 225 (45 soal) pada ujian sebenarnya.",
+    "twk_tiu": "Tiap jawaban benar bernilai 5, salah bernilai 0. Nilai maksimal TWK 150 (30 soal) dan TIU 175 (35 soal) pada ujian sebenarnya."
+  },
+  "bagian": [
+    {
+      "jumlah_soal": 10,
+      "kode": "TWK",
+      "nama": "Tes Wawasan Kebangsaan",
+      "soal": [
+        {
+          "jawaban_benar": "D",
+          "nomor": 1,
+          "pembahasan": "Sila ke-4 Pancasila berbunyi 'Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan', yang diwujudkan melalui musyawarah mufakat.",
+          "pertanyaan": "Musyawarah untuk mencapai mufakat merupakan pengamalan Pancasila sila ke-...",
+          "pilihan": {
+            "A": "1",
+            "B": "2",
+            "C": "3",
+            "D": "4",
+            "E": "5"
+          }
+        },
+        {
+          "jawaban_benar": "B",
+          "nomor": 2,
+          "pembahasan": "Bhinneka Tunggal Ika berasal dari Kitab Sutasoma karya Mpu Tantular pada masa Kerajaan Majapahit, artinya berbeda-beda tetapi tetap satu jua.",
+          "pertanyaan": "Semboyan Bhinneka Tunggal Ika berasal dari kitab Sutasoma yang ditulis oleh...",
+          "pilihan": {
+            "A": "Mpu Prapanca",
+            "B": "Mpu Tantular",
+            "C": "Mpu Kanwa",
+            "D": "Mpu Sedah",
+            "E": "Mpu Panuluh"
+          }
+        },
+        {
+          "jawaban_benar": "C",
+          "nomor": 3,
+          "pembahasan": "Pasal 1 ayat (1) UUD 1945: 'Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.'",
+          "pertanyaan": "Menurut Pasal 1 ayat (1) UUD 1945, Negara Indonesia ialah negara kesatuan yang berbentuk...",
+          "pilihan": {
+            "A": "Kerajaan",
+            "B": "Federasi",
+            "C": "Republik",
+            "D": "Monarki konstitusional",
+            "E": "Serikat"
+          }
+        },
+        {
+          "jawaban_benar": "B",
+          "nomor": 4,
+          "pembahasan": "Bulu sayap 17 helai melambangkan tanggal 17, bulu ekor 8 helai melambangkan bulan Agustus, dan bulu leher 45 helai melambangkan tahun 1945.",
+          "pertanyaan": "Jumlah bulu pada sayap Garuda Pancasila adalah 17 helai, yang melambangkan...",
+          "pilihan": {
+            "A": "Bulan kemerdekaan",
+            "B": "Tanggal proklamasi kemerdekaan",
+            "C": "Tahun kemerdekaan",
+            "D": "Jumlah sila Pancasila",
+            "E": "Jumlah provinsi saat merdeka"
+          }
+        },
+        {
+          "jawaban_benar": "B",
+          "nomor": 5,
+          "pembahasan": "Sumpah Pemuda 28 Oktober 1928 butir ketiga: 'Kami putra dan putri Indonesia menjunjung bahasa persatuan, bahasa Indonesia.'",
+          "pertanyaan": "Bahasa Indonesia sebagai bahasa persatuan bangsa Indonesia ditegaskan pertama kali dalam...",
+          "pilihan": {
+            "A": "Proklamasi Kemerdekaan 1945",
+            "B": "Sumpah Pemuda 28 Oktober 1928",
+            "C": "Sidang BPUPKI",
+            "D": "Piagam Jakarta",
+            "E": "UUD 1945 Pasal 36"
+          }
+        },
+        {
+          "jawaban_benar": "B",
+          "nomor": 6,
+          "pembahasan": "Indonesia menganut sistem pemerintahan presidensial, di mana presiden adalah kepala negara sekaligus kepala pemerintahan.",
+          "pertanyaan": "Sistem pemerintahan yang dianut Negara Kesatuan Republik Indonesia adalah sistem...",
+          "pilihan": {
+            "A": "Parlementer",
+            "B": "Presidensial",
+            "C": "Semi presidensial",
+            "D": "Monarki",
+            "E": "Federal"
+          }
+        },
+        {
+          "jawaban_benar": "C",
+          "nomor": 7,
+          "pembahasan": "Mahkamah Konstitusi berwenang menguji undang-undang terhadap UUD 1945 (judicial review), sesuai Pasal 24C UUD 1945.",
+          "pertanyaan": "Lembaga negara yang berwenang menguji undang-undang terhadap Undang-Undang Dasar adalah...",
+          "pilihan": {
+            "A": "Mahkamah Agung",
+            "B": "Dewan Perwakilan Rakyat",
+            "C": "Mahkamah Konstitusi",
+            "D": "Komisi Yudisial",
+            "E": "Badan Pemeriksa Keuangan"
+          }
+        },
+        {
+          "jawaban_benar": "B",
+          "nomor": 8,
+          "pembahasan": "Tujuan negara dalam Pembukaan UUD 1945 alinea keempat: melindungi segenap bangsa Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia.",
+          "pertanyaan": "Salah satu tujuan negara Indonesia sebagaimana tercantum dalam alinea keempat Pembukaan UUD 1945 adalah...",
+          "pilihan": {
+            "A": "Menguasai negara lain",
+            "B": "Mencerdaskan kehidupan bangsa",
+            "C": "Menghapus semua perbedaan",
+            "D": "Membatasi kebebasan warga",
+            "E": "Menyeragamkan budaya daerah"
+          }
+        },
+        {
+          "jawaban_benar": "B",
+          "nomor": 9,
+          "pembahasan": "Pancasila disahkan sebagai dasar negara dalam sidang PPKI pada 18 Agustus 1945, bersamaan dengan pengesahan UUD 1945.",
+          "pertanyaan": "Pancasila disahkan sebagai dasar negara oleh PPKI pada tanggal...",
+          "pilihan": {
+            "A": "17 Agustus 1945",
+            "B": "18 Agustus 1945",
+            "C": "1 Juni 1945",
+            "D": "22 Juni 1945",
+            "E": "29 Mei 1945"
+          }
+        },
+        {
+          "jawaban_benar": "B",
+          "nomor": 10,
+          "pembahasan": "Sila kedua menekankan pengakuan atas martabat manusia, penghormatan terhadap hak asasi manusia, serta sikap tenggang rasa dan tidak semena-mena.",
+          "pertanyaan": "Sikap yang mencerminkan pengamalan sila kedua Pancasila, 'Kemanusiaan yang adil dan beradab', adalah...",
+          "pilihan": {
+            "A": "Memaksakan kehendak kepada orang lain",
+            "B": "Menghormati hak asasi manusia dan bersikap tenggang rasa",
+            "C": "Mengutamakan kepentingan pribadi di atas segalanya",
+            "D": "Bersikap acuh terhadap penderitaan orang lain",
+            "E": "Membedakan perlakuan berdasarkan suku dan agama"
+          }
+        }
+      ]
+    },
+    {
+      "jumlah_soal": 10,
+      "kode": "TIU",
+      "nama": "Tes Intelegensia Umum",
+      "soal": [
+        {
+          "jawaban_benar": "B",
+          "nomor": 11,
+          "pembahasan": "Lestari berarti tetap ada / tidak berubah / kekal, sinonimnya adalah abadi.",
+          "pertanyaan": "Sinonim dari kata LESTARI adalah...",
+          "pilihan": {
+            "A": "Musnah",
+            "B": "Abadi",
+            "C": "Rusak",
+            "D": "Fana",
+            "E": "Hilang"
+          }
+        },
+        {
+          "jawaban_benar": "C",
+          "nomor": 12,
+          "pembahasan": "Dinamis berarti bergerak dan berubah-ubah; antonimnya adalah statis, yang berarti diam dan tidak berubah.",
+          "pertanyaan": "Antonim dari kata DINAMIS adalah...",
+          "pilihan": {
+            "A": "Aktif",
+            "B": "Lincah",
+            "C": "Statis",
+            "D": "Cepat",
+            "E": "Energik"
+          }
+        },
+        {
+          "jawaban_benar": "D",
+          "nomor": 13,
+          "pembahasan": "Pola: tiap bilangan dikali 2 lalu ditambah 1. 3x2+1=7, 7x2+1=15, 15x2+1=31, 31x2+1=63, 63x2+1=127.",
+          "pertanyaan": "3, 7, 15, 31, 63, ... Bilangan selanjutnya adalah...",
+          "pilihan": {
+            "A": "95",
+            "B": "120",
+            "C": "125",
+            "D": "127",
+            "E": "129"
+          }
+        },
+        {
+          "jawaban_benar": "C",
+          "nomor": 14,
+          "pembahasan": "Selisih antar bilangan bertambah 2: 4, 6, 8, 10, maka selisih berikutnya 12. 30+12=42.",
+          "pertanyaan": "2, 6, 12, 20, 30, ... Bilangan selanjutnya adalah...",
+          "pilihan": {
+            "A": "36",
+            "B": "40",
+            "C": "42",
+            "D": "44",
+            "E": "48"
+          }
+        },
+        {
+          "jawaban_benar": "C",
+          "nomor": 15,
+          "pembahasan": "Diskon 20% dari Rp250.000 = Rp50.000. Harga setelah diskon = Rp250.000 - Rp50.000 = Rp200.000.",
+          "pertanyaan": "Sebuah barang seharga Rp250.000 dijual dengan diskon 20%. Harga setelah diskon adalah...",
+          "pilihan": {
+            "A": "Rp180.000",
+            "B": "Rp190.000",
+            "C": "Rp200.000",
+            "D": "Rp210.000",
+            "E": "Rp230.000"
+          }
+        },
+        {
+          "jawaban_benar": "B",
+          "nomor": 16,
+          "pembahasan": "Total bagian = 3+5 = 8. Uang Andi = 3/8 x Rp64.000 = Rp24.000.",
+          "pertanyaan": "Perbandingan uang Andi dan Budi adalah 3 : 5. Jika jumlah uang mereka Rp64.000, maka uang Andi adalah...",
+          "pilihan": {
+            "A": "Rp20.000",
+            "B": "Rp24.000",
+            "C": "Rp30.000",
+            "D": "Rp36.000",
+            "E": "Rp40.000"
+          }
+        },
+        {
+          "jawaban_benar": "B",
+          "nomor": 17,
+          "pembahasan": "Silogisme: premis mayor berlaku untuk semua pegawai negeri, Budi termasuk pegawai negeri, maka kesimpulan berlaku untuk Budi.",
+          "pertanyaan": "Semua pegawai negeri wajib bersikap netral dalam pemilihan umum. Budi adalah pegawai negeri. Kesimpulan yang tepat adalah...",
+          "pilihan": {
+            "A": "Budi boleh memihak salah satu calon",
+            "B": "Budi wajib bersikap netral dalam pemilihan umum",
+            "C": "Budi tidak perlu ikut pemilihan umum",
+            "D": "Budi harus menjadi tim sukses calon",
+            "E": "Tidak dapat disimpulkan"
+          }
+        },
+        {
+          "jawaban_benar": "B",
+          "nomor": 18,
+          "pembahasan": "Analogi hasil karya: penulis menghasilkan buku, pelukis menghasilkan lukisan.",
+          "pertanyaan": "PENULIS : BUKU = PELUKIS : ...",
+          "pilihan": {
+            "A": "Kuas",
+            "B": "Lukisan",
+            "C": "Cat",
+            "D": "Kanvas",
+            "E": "Galeri"
+          }
+        },
+        {
+          "jawaban_benar": "D",
+          "nomor": 19,
+          "pembahasan": "Jarak = kecepatan x waktu = 90 x 2,5 = 225 km.",
+          "pertanyaan": "Sebuah kereta melaju dengan kecepatan 90 km/jam selama 2,5 jam. Jarak yang ditempuh kereta tersebut adalah...",
+          "pilihan": {
+            "A": "180 km",
+            "B": "200 km",
+            "C": "210 km",
+            "D": "225 km",
+            "E": "240 km"
+          }
+        },
+        {
+          "jawaban_benar": "D",
+          "nomor": 20,
+          "pembahasan": "15% x 240 = 15/100 x 240 = 36.",
+          "pertanyaan": "15% dari 240 adalah...",
+          "pilihan": {
+            "A": "30",
+            "B": "32",
+            "C": "34",
+            "D": "36",
+            "E": "40"
+          }
+        }
+      ]
+    },
+    {
+      "jumlah_soal": 10,
+      "keterangan": "Setiap pilihan jawaban memiliki skor 1 sampai 5. Pilih jawaban yang paling mencerminkan sikap terbaik sebagai calon ASN.",
+      "kode": "TKP",
+      "nama": "Tes Karakteristik Pribadi",
+      "soal": [
+        {
+          "jawaban_benar": "D",
+          "nomor": 21,
+          "pembahasan": "Sikap terbaik adalah mengutamakan tanggung jawab pekerjaan yang mendesak sambil tetap menyelesaikan urusan keluarga dengan komunikasi dan pengaturan ulang.",
+          "pertanyaan": "Atasan memberikan tugas mendadak 30 menit sebelum jam pulang, padahal Anda sudah berjanji menjemput anak. Apa yang Anda lakukan?",
+          "pilihan": [
+            {
+              "opsi": "A",
+              "skor": 1,
+              "teks": "Menolak tugas tersebut karena sudah di luar jam kerja"
+            },
+            {
+              "opsi": "B",
+              "skor": 2,
+              "teks": "Mengerjakan tugas seadanya lalu pulang tepat waktu"
+            },
+            {
+              "opsi": "C",
+              "skor": 3,
+              "teks": "Meminta rekan kerja mengerjakan tugas itu tanpa izin atasan"
+            },
+            {
+              "opsi": "D",
+              "skor": 5,
+              "teks": "Menyelesaikan tugas yang mendesak, lalu mengatur ulang jadwal jemput anak dengan keluarga"
+            },
+            {
+              "opsi": "E",
+              "skor": 4,
+              "teks": "Mengerjakan tugas sambil mengeluh kepada rekan kerja"
+            }
+          ]
+        },
+        {
+          "jawaban_benar": "C",
+          "nomor": 22,
+          "pembahasan": "Pendekatan personal yang bijak lebih baik daripada langsung melaporkan atau membalas secara terbuka, karena memberi kesempatan rekan untuk memperbaiki diri.",
+          "pertanyaan": "Anda melihat rekan kerja menjelek-jelekkan instansi tempat Anda bekerja di media sosial. Apa tindakan Anda?",
+          "pilihan": [
+            {
+              "opsi": "A",
+              "skor": 2,
+              "teks": "Membiarkannya karena itu urusan pribadi rekan tersebut"
+            },
+            {
+              "opsi": "B",
+              "skor": 1,
+              "teks": "Ikut mengomentari dan menyebarkan unggahan tersebut"
+            },
+            {
+              "opsi": "C",
+              "skor": 5,
+              "teks": "Mengingatkan rekan tersebut secara pribadi agar tidak mengulangi dan menjaga nama baik instansi"
+            },
+            {
+              "opsi": "D",
+              "skor": 3,
+              "teks": "Langsung melaporkannya ke atasan tanpa berbicara dulu dengan rekan tersebut"
+            },
+            {
+              "opsi": "E",
+              "skor": 4,
+              "teks": "Membalas unggahannya dengan membela instansi secara terbuka"
+            }
+          ]
+        },
+        {
+          "jawaban_benar": "B",
+          "nomor": 23,
+          "pembahasan": "Pelayanan publik yang baik adalah tetap tenang, mendengarkan, dan menjelaskan solusi dengan sopan meski warga sedang emosi.",
+          "pertanyaan": "Seorang warga datang ke loket pelayanan dengan nada marah karena berkasnya ditolak. Apa yang Anda lakukan?",
+          "pilihan": [
+            {
+              "opsi": "A",
+              "skor": 1,
+              "teks": "Membalas dengan nada yang sama agar warga diam"
+            },
+            {
+              "opsi": "B",
+              "skor": 5,
+              "teks": "Mendengarkan keluhannya dengan tenang, lalu menjelaskan syarat yang kurang dengan sopan"
+            },
+            {
+              "opsi": "C",
+              "skor": 2,
+              "teks": "Meminta warga tersebut datang lain hari"
+            },
+            {
+              "opsi": "D",
+              "skor": 1,
+              "teks": "Meminta petugas keamanan mengusir warga tersebut"
+            },
+            {
+              "opsi": "E",
+              "skor": 3,
+              "teks": "Menjelaskan syaratnya sambil tetap menunjukkan wajah tidak senang"
+            }
+          ]
+        },
+        {
+          "jawaban_benar": "D",
+          "nomor": 24,
+          "pembahasan": "Penyalahgunaan dana adalah pelanggaran integritas. Tindakan yang benar adalah melapor melalui jalur resmi agar ditindaklanjuti sesuai prosedur.",
+          "pertanyaan": "Anda mengetahui rekan kerja menyalahgunakan dana kegiatan kantor untuk kepentingan pribadi. Apa yang Anda lakukan?",
+          "pilihan": [
+            {
+              "opsi": "A",
+              "skor": 1,
+              "teks": "Mendiamkannya karena bukan urusan Anda"
+            },
+            {
+              "opsi": "B",
+              "skor": 2,
+              "teks": "Menyebarkan kabar itu kepada rekan kerja lain"
+            },
+            {
+              "opsi": "C",
+              "skor": 4,
+              "teks": "Mengingatkan rekan tersebut dan memintanya mengembalikan dana"
+            },
+            {
+              "opsi": "D",
+              "skor": 5,
+              "teks": "Melaporkan melalui jalur resmi sesuai prosedur yang berlaku"
+            },
+            {
+              "opsi": "E",
+              "skor": 1,
+              "teks": "Meminta bagian dari dana tersebut agar Anda diam"
+            }
+          ]
+        },
+        {
+          "jawaban_benar": "B",
+          "nomor": 25,
+          "pembahasan": "Kerja tim yang efektif adalah membagi tugas sesuai kemampuan dan menyusun prioritas, sehingga target tercapai bersama.",
+          "pertanyaan": "Tim Anda harus menyelesaikan laporan penting dalam waktu 2 hari, padahal beban kerja sedang sangat tinggi. Apa yang Anda lakukan?",
+          "pilihan": [
+            {
+              "opsi": "A",
+              "skor": 2,
+              "teks": "Mengerjakan sendiri tanpa melibatkan tim agar cepat selesai"
+            },
+            {
+              "opsi": "B",
+              "skor": 5,
+              "teks": "Membagi tugas sesuai kemampuan anggota tim dan menyusun prioritas bersama"
+            },
+            {
+              "opsi": "C",
+              "skor": 3,
+              "teks": "Meminta perpanjangan waktu tanpa mencoba mengerjakannya dulu"
+            },
+            {
+              "opsi": "D",
+              "skor": 1,
+              "teks": "Mengerjakan bagian yang mudah saja dan membiarkan sisanya"
+            },
+            {
+              "opsi": "E",
+              "skor": 2,
+              "teks": "Menunggu instruksi atasan tanpa inisiatif apa pun"
+            }
+          ]
+        },
+        {
+          "jawaban_benar": "A",
+          "nomor": 26,
+          "pembahasan": "Sikap profesional adalah menerima kritik, mengevaluasi diri, dan memperbaiki ide agar lebih baik di kesempatan berikutnya.",
+          "pertanyaan": "Ide Anda ditolak dalam rapat karena dianggap kurang sesuai. Bagaimana sikap Anda?",
+          "pilihan": [
+            {
+              "opsi": "A",
+              "skor": 5,
+              "teks": "Menerima dengan lapang dada, mengevaluasi kekurangan ide, lalu memperbaikinya"
+            },
+            {
+              "opsi": "B",
+              "skor": 2,
+              "teks": "Bersikeras mempertahankan ide tersebut meski sudah ditolak"
+            },
+            {
+              "opsi": "C",
+              "skor": 1,
+              "teks": "Tidak mau lagi menyampaikan ide dalam rapat berikutnya"
+            },
+            {
+              "opsi": "D",
+              "skor": 1,
+              "teks": "Menyalahkan peserta rapat yang menolak ide Anda"
+            },
+            {
+              "opsi": "E",
+              "skor": 3,
+              "teks": "Menerima penolakan tetapi menyimpan dendam kepada yang menolak"
+            }
+          ]
+        },
+        {
+          "jawaban_benar": "B",
+          "nomor": 27,
+          "pembahasan": "Komunikasi yang baik dan pelayanan yang tetap ramah akan meredakan kegelisahan warga meski antrean panjang.",
+          "pertanyaan": "Antrean pelayanan di tempat Anda bekerja sangat panjang dan warga mulai gelisah. Apa yang Anda lakukan?",
+          "pilihan": [
+            {
+              "opsi": "A",
+              "skor": 2,
+              "teks": "Tetap melayani seperti biasa tanpa menghiraukan kegelisahan warga"
+            },
+            {
+              "opsi": "B",
+              "skor": 5,
+              "teks": "Menjelaskan penyebab antrean, meminta maaf, dan melayani dengan tetap ramah dan cepat"
+            },
+            {
+              "opsi": "C",
+              "skor": 1,
+              "teks": "Mendahulukan warga yang Anda kenal agar antrean berkurang"
+            },
+            {
+              "opsi": "D",
+              "skor": 1,
+              "teks": "Menutup loket sementara agar warga bubar"
+            },
+            {
+              "opsi": "E",
+              "skor": 3,
+              "teks": "Menyuruh warga menunggu di luar ruangan"
+            }
+          ]
+        },
+        {
+          "jawaban_benar": "C",
+          "nomor": 28,
+          "pembahasan": "Perbedaan pendapat diselesaikan dengan diskusi dan mencari solusi terbaik bersama, bukan dengan memaksakan kehendak atau menghindar.",
+          "pertanyaan": "Anda berbeda pendapat dengan rekan kerja mengenai cara menyelesaikan sebuah tugas. Bagaimana Anda menyikapinya?",
+          "pilihan": [
+            {
+              "opsi": "A",
+              "skor": 1,
+              "teks": "Memaksakan cara Anda karena merasa paling benar"
+            },
+            {
+              "opsi": "B",
+              "skor": 2,
+              "teks": "Menghindari rekan tersebut dan mengerjakan tugas sendiri"
+            },
+            {
+              "opsi": "C",
+              "skor": 5,
+              "teks": "Berdiskusi dengan rekan untuk mencari jalan tengah yang terbaik"
+            },
+            {
+              "opsi": "D",
+              "skor": 1,
+              "teks": "Membiarkan tugas terbengkalai karena tidak sepakat"
+            },
+            {
+              "opsi": "E",
+              "skor": 3,
+              "teks": "Meminta atasan memutuskan tanpa berdiskusi dulu"
+            }
+          ]
+        },
+        {
+          "jawaban_benar": "B",
+          "nomor": 29,
+          "pembahasan": "Sikap belajar mandiri dan proaktif bertanya menunjukkan kemauan berkembang dan tanggung jawab terhadap tugas.",
+          "pertanyaan": "Anda diberi tugas yang belum pernah Anda kerjakan sebelumnya dan tidak ada yang membimbing. Apa yang Anda lakukan?",
+          "pilihan": [
+            {
+              "opsi": "A",
+              "skor": 1,
+              "teks": "Menolak tugas tersebut karena bukan bidang Anda"
+            },
+            {
+              "opsi": "B",
+              "skor": 5,
+              "teks": "Mencoba mempelajarinya secara mandiri dan bertanya kepada yang berpengalaman"
+            },
+            {
+              "opsi": "C",
+              "skor": 1,
+              "teks": "Mengerjakannya asal-asalan agar cepat selesai"
+            },
+            {
+              "opsi": "D",
+              "skor": 2,
+              "teks": "Menunda-nunda sampai ada yang membantu"
+            },
+            {
+              "opsi": "E",
+              "skor": 3,
+              "teks": "Mengerjakan seadanya tanpa berusaha memahami tugasnya"
+            }
+          ]
+        },
+        {
+          "jawaban_benar": "C",
+          "nomor": 30,
+          "pembahasan": "Keberatan terhadap arahan atasan disampaikan secara sopan, berbasis data, dan disertai alternatif solusi — bukan dengan penolakan terbuka atau diam-diam.",
+          "pertanyaan": "Atasan memberikan arahan yang menurut Anda kurang tepat dan berisiko merugikan pelayanan. Apa yang Anda lakukan?",
+          "pilihan": [
+            {
+              "opsi": "A",
+              "skor": 2,
+              "teks": "Mengikuti arahan begitu saja tanpa peduli akibatnya"
+            },
+            {
+              "opsi": "B",
+              "skor": 1,
+              "teks": "Menolak arahan tersebut di depan banyak orang"
+            },
+            {
+              "opsi": "C",
+              "skor": 5,
+              "teks": "Menyampaikan keberatan secara sopan disertai data dan alternatif solusi"
+            },
+            {
+              "opsi": "D",
+              "skor": 3,
+              "teks": "Mengabaikan arahan dan mengerjakan dengan cara sendiri diam-diam"
+            },
+            {
+              "opsi": "E",
+              "skor": 1,
+              "teks": "Mengeluh kepada rekan kerja tentang arahan atasan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kode": "SATWA",
+      "nama": "Keterampilan Satwa (SKB Pelatih dan Perawat Satwa Liar)",
+      "jumlah_soal": 30,
+      "soal": [
+        {
+          "nomor": 1,
+          "pertanyaan": "Undang-Undang Nomor 5 Tahun 1990 mengatur tentang...",
+          "pilihan": {
+            "A": "Kehutanan",
+            "B": "Konservasi Sumber Daya Alam Hayati dan Ekosistemnya",
+            "C": "Perlindungan dan Pengelolaan Lingkungan Hidup",
+            "D": "Peternakan dan Kesehatan Hewan",
+            "E": "Perikanan"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "UU 5/1990 adalah UU tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya (KSDAE)."
+        },
+        {
+          "nomor": 2,
+          "pertanyaan": "Undang-Undang Nomor 41 Tahun 1999 mengatur tentang...",
+          "pilihan": {
+            "A": "Kehutanan",
+            "B": "Konservasi Sumber Daya Alam Hayati",
+            "C": "Aparatur Sipil Negara",
+            "D": "Lembaga Konservasi",
+            "E": "Kesehatan Hewan"
+          },
+          "jawaban_benar": "A",
+          "pembahasan": "UU 41/1999 adalah UU tentang Kehutanan."
+        },
+        {
+          "nomor": 3,
+          "pertanyaan": "Peraturan Menteri Kehutanan Nomor P.48/Menhut-II/2008 berisi pedoman tentang...",
+          "pilihan": {
+            "A": "Penangkaran satwa liar",
+            "B": "Penanggulangan konflik antara manusia dan satwa liar",
+            "C": "Perdagangan satwa dilindungi",
+            "D": "Pelepasliaran satwa",
+            "E": "Pengelolaan kebun binatang"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Permenhut 48/2008 adalah Pedoman Penanggulangan Konflik antara Manusia dan Satwa Liar."
+        },
+        {
+          "nomor": 4,
+          "pertanyaan": "Daftar jenis tumbuhan dan satwa yang dilindungi di Indonesia ditetapkan dalam...",
+          "pilihan": {
+            "A": "PP 7 Tahun 1999",
+            "B": "Permen LHK Nomor P.106 Tahun 2018",
+            "C": "UU 41 Tahun 1999",
+            "D": "Permen LHK Nomor P.22 Tahun 2019",
+            "E": "PP 11 Tahun 2017"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Permen LHK P.106/2018 menetapkan jenis tumbuhan dan satwa yang dilindungi."
+        },
+        {
+          "nomor": 5,
+          "pertanyaan": "Peraturan Pemerintah Nomor 7 Tahun 1999 mengatur tentang...",
+          "pilihan": {
+            "A": "Manajemen Pegawai Negeri Sipil",
+            "B": "Lembaga Konservasi",
+            "C": "Pengawetan Jenis Tumbuhan dan Satwa",
+            "D": "Konflik manusia dan satwa liar",
+            "E": "Kawasan suaka alam"
+          },
+          "jawaban_benar": "C",
+          "pembahasan": "PP 7/1999 adalah PP tentang Pengawetan Jenis Tumbuhan dan Satwa."
+        },
+        {
+          "nomor": 6,
+          "pertanyaan": "Peraturan Menteri LHK Nomor P.22 Tahun 2019 mengatur tentang...",
+          "pilihan": {
+            "A": "Jenis satwa dilindungi",
+            "B": "Lembaga Konservasi",
+            "C": "Konflik satwa liar",
+            "D": "Manajemen PNS",
+            "E": "Pengawetan satwa"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Permen LHK P.22/2019 adalah peraturan tentang Lembaga Konservasi."
+        },
+        {
+          "nomor": 7,
+          "pertanyaan": "Undang-Undang Nomor 20 Tahun 2023 mengatur tentang...",
+          "pilihan": {
+            "A": "Kehutanan",
+            "B": "Aparatur Sipil Negara",
+            "C": "Konservasi Sumber Daya Alam Hayati",
+            "D": "Pemerintahan Daerah",
+            "E": "Kesehatan Hewan"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "UU 20/2023 adalah UU tentang Aparatur Sipil Negara (ASN)."
+        },
+        {
+          "nomor": 8,
+          "pertanyaan": "Peraturan Pemerintah Nomor 11 Tahun 2017 mengatur tentang...",
+          "pilihan": {
+            "A": "Pengawetan Jenis Tumbuhan dan Satwa",
+            "B": "Manajemen Pegawai Negeri Sipil",
+            "C": "Lembaga Konservasi",
+            "D": "Disiplin PNS",
+            "E": "Pengadaan CPNS"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "PP 11/2017 adalah PP tentang Manajemen Pegawai Negeri Sipil."
+        },
+        {
+          "nomor": 9,
+          "pertanyaan": "Seekor satwa di kandang tampak lesu, nafsu makan turun, dan menyendiri dari kelompoknya. Tindakan pertama yang tepat adalah...",
+          "pilihan": {
+            "A": "Memberi obat manusia seadanya",
+            "B": "Memaksanya makan dengan tangan",
+            "C": "Mencatat gejala, memisahkan bila perlu, dan melapor ke dokter hewan/atasan",
+            "D": "Membiarkannya karena pasti sembuh sendiri",
+            "E": "Melepasnya ke alam"
+          },
+          "jawaban_benar": "C",
+          "pembahasan": "Perubahan perilaku dan nafsu makan adalah tanda awal sakit; catat, amankan, dan laporkan ke dokter hewan, jangan memberi obat sembarangan."
+        },
+        {
+          "nomor": 10,
+          "pertanyaan": "Prinsip pemberian pakan (feeding) yang benar untuk satwa peliharaan konservasi adalah...",
+          "pilihan": {
+            "A": "Memberi makanan olahan manusia agar satwa senang",
+            "B": "Pakan disesuaikan kebutuhan nutrisi dan perilaku makan alami tiap jenis satwa",
+            "C": "Pakan sebanyak-banyaknya tanpa takaran",
+            "D": "Hanya satu jenis pakan untuk semua satwa",
+            "E": "Pakan diberikan kapan saja tanpa jadwal"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Pakan harus sesuai kebutuhan nutrisi, jenis, dan perilaku makan alami satwa, dengan takaran dan jadwal teratur."
+        },
+        {
+          "nomor": 11,
+          "pertanyaan": "Pengayaan lingkungan (enrichment) di kandang bertujuan untuk...",
+          "pilihan": {
+            "A": "Membuat kandang terlihat ramai untuk pengunjung",
+            "B": "Merangsang perilaku alami dan mencegah kebosanan/stres satwa",
+            "C": "Mengurangi kebutuhan pakan",
+            "D": "Melatih satwa tampil di pertunjukan",
+            "E": "Menggantikan kebutuhan ruang gerak"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Enrichment merangsang perilaku alami, mengurangi stres dan perilaku abnormal akibat kebosanan."
+        },
+        {
+          "nomor": 12,
+          "pertanyaan": "Syarat kandang satwa yang baik antara lain...",
+          "pilihan": {
+            "A": "Sempit agar satwa mudah ditangkap",
+            "B": "Ada tempat berlindung, ruang gerak cukup, drainase dan sanitasi baik, serta aman dari pelarian",
+            "C": "Selalu basah dan becek",
+            "D": "Tanpa pagar pengaman",
+            "E": "Dekat tempat sampah"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Kandang harus memberi ruang gerak, tempat berlindung, sanitasi dan drainase baik, dan keamanan bagi satwa maupun perawat."
+        },
+        {
+          "nomor": 13,
+          "pertanyaan": "Perawatan rutin satwa (grooming dan pemeriksaan fisik berkala) bermanfaat untuk...",
+          "pilihan": {
+            "A": "Membuat satwa jinak untuk difoto",
+            "B": "Mendeteksi dini luka, parasit, dan masalah kesehatan",
+            "C": "Mengurangi nafsu makan satwa",
+            "D": "Menggantikan vaksinasi",
+            "E": "Melatih satwa beratraksi"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Pemeriksaan dan perawatan rutin membantu deteksi dini gangguan kesehatan."
+        },
+        {
+          "nomor": 14,
+          "pertanyaan": "Perilaku mondar-mandir berulang di jalur yang sama (pacing) pada satwa kandang umumnya menunjukkan...",
+          "pilihan": {
+            "A": "Satwa sedang berolahraga sehat",
+            "B": "Perilaku stereotipik akibat stres/kebosanan",
+            "C": "Tanda satwa siap dilepasliarkan",
+            "D": "Perilaku kawin",
+            "E": "Tanda satwa kenyang"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Pacing berulang adalah perilaku stereotipik yang menandakan stres atau kurangnya pengayaan lingkungan."
+        },
+        {
+          "nomor": 15,
+          "pertanyaan": "Dalam pengelolaan reproduksi satwa di lembaga konservasi, pencatatan siklus birahi (estrus) berguna untuk...",
+          "pilihan": {
+            "A": "Menentukan harga jual satwa",
+            "B": "Merencanakan perkawinan dan memperkirakan waktu kelahiran",
+            "C": "Mengurangi pakan induk",
+            "D": "Menentukan jenis kelamin anak",
+            "E": "Menggantikan pemeriksaan dokter hewan"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Catatan estrus membantu perencanaan perkawinan dan pemantauan kebuntingan/kelahiran."
+        },
+        {
+          "nomor": 16,
+          "pertanyaan": "Buku silsilah dan catatan individu satwa (studbook/recording) berfungsi untuk...",
+          "pilihan": {
+            "A": "Promosi wisata",
+            "B": "Mendokumentasikan identitas, asal-usul, kesehatan, dan riwayat tiap individu satwa",
+            "C": "Menghitung tiket masuk",
+            "D": "Menggantikan izin pemeliharaan",
+            "E": "Menentukan nama satwa"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Pencatatan individu penting untuk pengelolaan populasi, kesehatan, dan menghindari perkawinan sedarah."
+        },
+        {
+          "nomor": 17,
+          "pertanyaan": "Cara yang benar mengurangi konflik manusia-satwa liar di permukiman adalah...",
+          "pilihan": {
+            "A": "Memberi makan satwa liar agar tidak masuk rumah",
+            "B": "Mengamankan sampah dan sisa makanan, tidak memberi makan satwa liar, dan melapor ke petugas bila satwa masuk",
+            "C": "Menangkap dan memelihara satwa liar di rumah",
+            "D": "Meracuni satwa yang masuk pekarangan",
+            "E": "Membakar semak di sekitar rumah"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Sampah dan pakan terbuka menarik satwa liar; amankan sumber makanan dan libatkan petugas/BKSDA."
+        },
+        {
+          "nomor": 18,
+          "pertanyaan": "Jumlah maksimum individu yang dapat didukung habitat tanpa merusak lingkungan disebut...",
+          "pilihan": {
+            "A": "Populasi minimum",
+            "B": "Daya dukung habitat (carrying capacity)",
+            "C": "Kepadatan relatif",
+            "D": "Laju pertumbuhan",
+            "E": "Ukuran populasi efektif"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Carrying capacity adalah daya dukung habitat terhadap populasi satwa."
+        },
+        {
+          "nomor": 19,
+          "pertanyaan": "Terputusnya habitat menjadi petak-petak kecil yang terpisah (fragmentasi) dapat diatasi antara lain dengan...",
+          "pilihan": {
+            "A": "Membangun pagar di semua batas hutan",
+            "B": "Membuat koridor satwa yang menghubungkan petak-petak habitat",
+            "C": "Memindahkan semua satwa ke kebun binatang",
+            "D": "Menebang sisa hutan",
+            "E": "Memburu satwa yang keluar habitat"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Koridor habitat menghubungkan fragmen habitat sehingga satwa dapat bergerak dan bertukar gen."
+        },
+        {
+          "nomor": 20,
+          "pertanyaan": "Bila menemukan satwa liar dilindungi terluka di jalan, tindakan yang tepat adalah...",
+          "pilihan": {
+            "A": "Menangkapnya sendiri dan membawanya pulang",
+            "B": "Menjaga jarak aman, tidak menyentuh sembarangan, dan menghubungi BKSDA/petugas berwenang",
+            "C": "Memberinya makanan dan melepasnya begitu saja",
+            "D": "Mengunggahnya ke media sosial lalu pergi",
+            "E": "Memindahkannya ke kandang ayam"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Penanganan satwa liar harus oleh petugas berwenang demi keselamatan manusia dan satwa."
+        },
+        {
+          "nomor": 21,
+          "pertanyaan": "Syarat satwa hasil rehabilitasi dapat dilepasliarkan antara lain...",
+          "pilihan": {
+            "A": "Sudah jinak dan suka manusia",
+            "B": "Sehat, mampu mencari makan dan menunjukkan perilaku alami, serta habitat pelepasliaran sesuai",
+            "C": "Berat badan paling besar",
+            "D": "Pernah tampil di pertunjukan",
+            "E": "Tidak perlu izin siapa pun"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Pelepasliaran mensyaratkan kesehatan, kemandirian perilaku alami, kesesuaian habitat, dan izin/prosedur resmi."
+        },
+        {
+          "nomor": 22,
+          "pertanyaan": "Metode pelatihan satwa yang dianjurkan dalam konservasi modern adalah...",
+          "pilihan": {
+            "A": "Hukuman fisik bila salah",
+            "B": "Penguatan positif (positive reinforcement), misalnya hadiah pakan saat perilaku yang diinginkan muncul",
+            "C": "Membuat satwa lapar berhari-hari",
+            "D": "Mengurung satwa di ruang gelap",
+            "E": "Berteriak keras-keras"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Positive reinforcement melatih perilaku (mis. untuk pemeriksaan medis) tanpa kekerasan."
+        },
+        {
+          "nomor": 23,
+          "pertanyaan": "Untuk mencegah penularan penyakit dari satwa ke manusia (zoonosis), perawat satwa wajib...",
+          "pilihan": {
+            "A": "Bekerja tanpa alat pelindung agar satwa tidak takut",
+            "B": "Menggunakan APD sesuai tugas dan mencuci tangan setelah kontak dengan satwa/kandang",
+            "C": "Makan sambil membersihkan kandang",
+            "D": "Memegang satwa sakit lalu memegang satwa sehat tanpa cuci tangan",
+            "E": "Membawa pulang peralatan kandang"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "APD dan kebersihan tangan adalah dasar pencegahan zoonosis."
+        },
+        {
+          "nomor": 24,
+          "pertanyaan": "Air minum untuk satwa peliharaan harus...",
+          "pilihan": {
+            "A": "Diberikan seminggu sekali",
+            "B": "Selalu tersedia, bersih, dan diganti secara teratur",
+            "C": "Dicampur obat setiap hari",
+            "D": "Hanya dari genangan di kandang",
+            "E": "Dibatasi agar kandang tidak basah"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Air bersih harus selalu tersedia dan wadahnya dibersihkan teratur."
+        },
+        {
+          "nomor": 25,
+          "pertanyaan": "Satwa yang baru datang ke lembaga konservasi harus dikarantina terlebih dahulu untuk...",
+          "pilihan": {
+            "A": "Melatihnya tampil",
+            "B": "Memastikan kesehatannya dan mencegah penularan penyakit ke satwa lain",
+            "C": "Mengurangi biaya pakan",
+            "D": "Membuatnya jinak",
+            "E": "Menunggu kandang dicat"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Karantina mencegah masuknya penyakit ke populasi satwa yang sudah ada."
+        },
+        {
+          "nomor": 26,
+          "pertanyaan": "Primata umumnya adalah satwa sosial. Pemeliharaan yang baik memperhatikan...",
+          "pilihan": {
+            "A": "Mengurungnya sendirian selamanya",
+            "B": "Kebutuhan hidup berkelompok dan interaksi sosial sesuai jenisnya",
+            "C": "Memberinya mainan elektronik",
+            "D": "Melarangnya memanjat",
+            "E": "Memberi pakan hanya daging"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Satwa sosial membutuhkan interaksi kelompok; isolasi berkepanjangan menimbulkan stres."
+        },
+        {
+          "nomor": 27,
+          "pertanyaan": "Perkawinan sedarah (inbreeding) pada populasi kecil satwa konservasi harus dihindari karena...",
+          "pilihan": {
+            "A": "Membuat anak satwa lebih besar",
+            "B": "Menurunkan keragaman genetik dan meningkatkan risiko cacat/penyakit keturunan",
+            "C": "Mempercepat pertumbuhan",
+            "D": "Menghemat biaya kandang",
+            "E": "Membuat satwa lebih jinak"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Inbreeding menurunkan keragaman genetik dan kesehatan keturunan."
+        },
+        {
+          "nomor": 28,
+          "pertanyaan": "Penandaan individu satwa, misalnya dengan microchip, berguna untuk...",
+          "pilihan": {
+            "A": "Hiasan tubuh satwa",
+            "B": "Identifikasi individu secara permanen untuk pencatatan dan pemantauan",
+            "C": "Melacak pengunjung",
+            "D": "Menggantikan kandang",
+            "E": "Menentukan harga satwa"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Microchip membantu identifikasi individu dalam dokumentasi dan pengelolaan."
+        },
+        {
+          "nomor": 29,
+          "pertanyaan": "Bila gajah liar masuk kebun warga, langkah yang benar adalah...",
+          "pilihan": {
+            "A": "Mengejar dan menyakiti gajah agar kapok",
+            "B": "Menjaga jarak, tidak memprovokasi, mengaktifkan peringatan dini, dan melapor ke petugas/BKSDA",
+            "C": "Memberi makan gajah di kebun",
+            "D": "Memasang jerat",
+            "E": "Menangkap anak gajah"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Gajah adalah satwa dilindungi; penanganan konflik dilakukan petugas dengan cara aman, bukan kekerasan."
+        },
+        {
+          "nomor": 30,
+          "pertanyaan": "Catatan harian perawat satwa sebaiknya memuat...",
+          "pilihan": {
+            "A": "Hanya jumlah pengunjung",
+            "B": "Pakan yang diberikan dan dimakan, kondisi kesehatan/perilaku, kebersihan kandang, dan kejadian penting",
+            "C": "Harga tiket",
+            "D": "Jadwal libur perawat saja",
+            "E": "Nama pengunjung"
+          },
+          "jawaban_benar": "B",
+          "pembahasan": "Catatan harian pakan, kesehatan, perilaku, dan kandang adalah dasar pemantauan satwa."
+        }
+      ]
+    }
+  ]
+}
